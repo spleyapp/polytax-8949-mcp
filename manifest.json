@@ -1,0 +1,33 @@
+{
+  "manifest_version": "0.2",
+  "name": "polytax-8949-mcp",
+  "version": "1.0.0",
+  "description": "100% read-only MCP auditing Polymarket 2026 FIFO/HIFO PnL, dangling $0 losing shares & Dec-31 tax-loss harvest opportunities.",
+  "author": {
+    "name": "Spley Ventures",
+    "url": "https://polytax8949.netlify.app"
+  },
+  "license": "MIT",
+  "server": {
+    "type": "node",
+    "entry_point": "bin/polytax-8949-mcp.mjs",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/bin/polytax-8949-mcp.mjs"]
+    }
+  },
+  "tools": [
+    {
+      "name": "scan_polymarket_taxes",
+      "description": "100% read-only Polymarket 2026 tax-loss harvest, FIFO/HIFO & dangling $0 share audit."
+    },
+    {
+      "name": "get_demo_whale_tax_audit",
+      "description": "Scan a live Polymarket leaderboard trader for 2026 tax-loss harvesting opportunities."
+    },
+    {
+      "name": "get_x402_payment_info",
+      "description": "Get PayAI Base/Polygon USDC x402 endpoint specs ($0.05/call) and Form 8949 CSV export info."
+    }
+  ]
+}

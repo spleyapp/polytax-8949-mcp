@@ -1,0 +1,33 @@
+{
+  "name": "polytax-8949-mcp",
+  "version": "1.0.0",
+  "description": "100% read-only MCP server & CLI auditing 2026 Polymarket FIFO/HIFO PnL, dangling $0 expired losing shares, Dec-31 tax-loss harvest opportunities & IRS Form 1099-DA risk.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "polytax-8949-mcp": "./bin/polytax-8949-mcp.mjs"
+  },
+  "scripts": {
+    "start": "node bin/polytax-8949-mcp.mjs",
+    "test": "node test/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "polymarket",
+    "crypto-tax",
+    "form-8949",
+    "1099-da",
+    "tax-loss-harvesting",
+    "x402",
+    "prediction-markets",
+    "ai-agent"
+  ],
+  "homepage": "https://polytax8949.netlify.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/spleyapp/polytax-8949-mcp.git"
+  }
+}
