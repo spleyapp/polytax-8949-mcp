@@ -1,5 +1,7 @@
 # PolyTax8949 MCP Server & CLI
 
+[![PolyTax8949 MCP server](https://glama.ai/mcp/servers/spleyapp/polytax-8949-mcp/badges/score.svg)](https://glama.ai/mcp/servers/spleyapp/polytax-8949-mcp)
+
 **100% Read-Only Polymarket 2026 Tax-Loss Harvest Radar, Dangling `$0` Expired Losing Shares Detector & IRS Form 1099-DA Risk Oracle.**
 
 - **Live Web App & Form 8949 / TurboTax / Koinly / Awaken CSV Exports ($29–$149):** https://polytax8949.netlify.app
@@ -36,3 +38,12 @@ npx -y github:spleyapp/polytax-8949-mcp --wallet 0xYOUR_ADDRESS --bracket 32
 
 ## Disclaimer
 Informational tax calculation & Form 8949 formatting tool; **not licensed CPA, tax, or legal advice**.
+
+## Glama MCP Server Directory
+
+[![PolyTax8949 MCP server](https://glama.ai/mcp/servers/spleyapp/polytax-8949-mcp/badges/score.svg)](https://glama.ai/mcp/servers/spleyapp/polytax-8949-mcp)
+
+Explore this server on [Glama](https://glama.ai/mcp/servers/spleyapp/polytax-8949-mcp) to:
+
+- browse the server's read-only tools and check its quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
